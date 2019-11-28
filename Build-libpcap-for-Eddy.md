@@ -1,5 +1,6 @@
 On 32bit linux
 
+    sudo apt-get install flex bison byacc
     mkdir libpcap;cd libpcap
     wget http://www.tcpdump.org/release/libpcap-1.8.1.tar.gz
     tar xvf libpcap-1.8.1.tar.gz
